@@ -103,7 +103,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     make --jobs=$(nproc) install
 
 # Runtime stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Install runtime dependencies
 RUN apk add --no-cache \
